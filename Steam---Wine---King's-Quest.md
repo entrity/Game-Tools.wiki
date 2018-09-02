@@ -2,11 +2,13 @@
 
 To download the game, you must use wine to install Steam and then launch Steam. The game will be downloaded to `<wine-steam-root>/steamapps/common/King's Quest Collection`
 
-# Steam with desktop
+# Wine desktop
 
-Using a steam desktop seems to be the only way to get my touchscreen to work with King's Quest.
+Using a wine desktop seems to be the only way to get my touchscreen to work with King's Quest.
 
-wine steam explore /desktop=kq,1024x768
+```
+wine explorer /desktop=kq,1024x768
+```
 
 # Dosbox without steam
 
