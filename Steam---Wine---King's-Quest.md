@@ -17,3 +17,12 @@ cd steama~1/common/king~1/kq6
 sierra.exe # can't run dokq6.exe b/c dosbox will complain that windows is needed
 ```
 
+## Automatically mount drive
+
+Edit `dosbox.conf`:
+
+[autoexec]
+# Lines in this section will be run at startup.
+mount c "/home/markham/.wine/drive_c/Program Files (x86)/Steam/steamapps/common/King's Quest Collection"
+c:
+cd kq6
