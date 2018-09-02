@@ -1,0 +1,19 @@
+# Download
+
+To download the game, you must use wine to install Steam and then launch Steam. The game will be downloaded to `<wine-steam-root>/steamapps/common/King's Quest Collection`
+
+# Dosbox without steam
+
+To have a decent window size, modify `dosbox.conf` in `<wine-steam-root>/steamapps/common/King's Quest Collection/dosbox-0.63`, then run dosbox *without* Steam:
+
+```bash
+# In linux bash...
+cd "~/.wine/drive_c/Program Files (x86)/Steam/steamapps/common/King's Quest Collection/dosbox-0.63"
+wine dosbox.exe
+# In wine shell... (assuming SteamWindows symlinks to your steam root)
+mount c /home/<username>/SteamWindows
+c:
+cd steama~1/common/king~1/kq6
+sierra.exe # can't run dokq6.exe b/c dosbox will complain that windows is needed
+```
+
