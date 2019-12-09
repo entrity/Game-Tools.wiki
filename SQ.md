@@ -1,3 +1,14 @@
+Spell-Quest/Run.desktop
+```
+[Desktop Entry]
+Version=1.0
+Name=Spell Quest
+Exec=/home/markham/tmp/start.sh
+Terminal=true
+Type=Application
+Categories=Education;Gaming;
+```
+
 Spell-Quest/hut/.Hermit.sh
 ```bash
 fold -w 60 -s <<-HEREDOC | less -r
@@ -50,5 +61,5 @@ start.sh
 #!/bin/bash
 
 THISDIR=$(dirname "$(readlink -f $0)")
-bash --rcfile "rcfile"
+bash --rcfile "$THISDIR/rcfile"
 ```
