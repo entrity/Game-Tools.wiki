@@ -1,5 +1,6 @@
 Change MacOS terminal theme
 ```
+# https://superuser.com/a/209920
 tell application "Terminal"
     repeat with w from 1 to count windows
         repeat with t from 1 to count tabs of window w
